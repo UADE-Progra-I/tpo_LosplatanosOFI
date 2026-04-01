@@ -4,9 +4,11 @@
 
 | Nombre y Apellido | Legajo | GitHub |
 |-------------------|--------|--------|
-| Adrian Ramirez | TU_LEGAJO | @tuusuario |
-| Integrante 2 | LEGAJO | @usuario |
-| Integrante 3 | LEGAJO | @usuario |
+| Adrian Maldonado | 96380167 | @tuusuario |
+| Santiago Coco    | 1220810 | @usuario |
+| Bruno Grecco     | 1116902 | @usuario |
+| Bautista Espejo  | ------- | @usuario |
+| Juansias         | ------- | @usuario |
 
 ---
 
