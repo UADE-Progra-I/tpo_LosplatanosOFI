@@ -7,7 +7,7 @@
 | Adrian Maldonado | 96380167 | @tuusuario |
 | Santiago Coco    | 1220810 | @usuario |
 | Bruno Grecco     | 1116902 | @usuario |
-| Bautista Espejo  | bautiputo | @usuario |
+| Bautista Espejo  | ------- | @usuario |
 | Juansias         | 1234567 | @usuario |
 
 ---
